@@ -4,226 +4,336 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mayuraj Ranawat — Associate Software Engineer</title>
-<meta name="description" content="Portfolio of Mayuraj Ranawat, Associate Software Engineer specializing in Angular, TypeScript, RxJS and Ruby on Rails.">
+<meta name="description" content="Portfolio of Mayuraj Ranawat, frontend-focused full stack Associate Software Engineer working with Angular, TypeScript, RxJS, Ruby on Rails and Node.js.">
+<meta property="og:title" content="Mayuraj Ranawat — Associate Software Engineer">
+<meta property="og:description" content="Frontend-focused full stack engineer — Angular & TypeScript, with hands-on Ruby on Rails and Node.js.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mayuraj-porfolio.vercel.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235b9bff'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' text-anchor='middle' fill='%230b0f17'%3EMR%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div id="route-track"><div id="route-progress"></div></div>
-<div id="route-marker"></div>
+<div id="route-track" aria-hidden="true"><div id="route-progress"></div></div>
+<div id="route-marker" aria-hidden="true"></div>
 
 <header class="nav">
   <div class="nav-inner">
-    <a href="#hero" class="nav-mark">Mayuraj's <span>Portfolio</span></a>
-    <ul class="nav-links">
+    <a href="#top" class="nav-mark">Mayuraj Ranawat</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
       <li><a href="#about">About</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
     </ul>
   </div>
 </header>
 
-<main>
+<main id="top">
 
-  <section id="hero">
+  <!-- Hero -->
+  <section class="hero">
     <div class="hero-glow" aria-hidden="true"></div>
+    <div class="container hero-grid">
+     <div class="hero-copy">
+      <p class="badge"><span class="badge-dot"></span>Open to new opportunities</p>
+      <h1>Hi, I'm Mayuraj.<br><span class="muted">I build fast, reliable web apps, front&nbsp;to&nbsp;back.</span></h1>
+      <p class="role-line">Associate Software Engineer · Full Stack, frontend-focused</p>
+      <p class="lead">3+ years at <strong>DispatchTrack</strong> building real-time logistics dashboards and shared component libraries in <strong>Angular &amp; TypeScript</strong>, with hands-on backend work in <strong>Ruby on Rails</strong> and <strong>Node.js</strong>.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#projects">View my work</a>
+        <a class="btn btn-secondary" href="assets/Mayuraj_Ranawat_Resume.pdf" download="Mayuraj_Ranawat_Resume.pdf">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2v8m0 0l-3-3m3 3l3-3M3 13h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download résumé
+        </a>
+      </div>
+     </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="terminal">
+          <div class="terminal-bar">
+            <span class="t-dot dot-pink"></span>
+            <span class="t-dot dot-blue"></span>
+            <span class="t-dot dot-line"></span>
+            <span class="terminal-title">mayuraj — git log</span>
+          </div>
+          <div class="terminal-body" id="git-log-body">
+            <div class="terminal-lines" id="git-log-lines"></div>
+          </div>
+        </div>
+      </div>
+
+      <dl class="stats">
+        <div><dt>3+ yrs</dt><dd>Professional experience</dd></div>
+        <div><dt>v13 → v22</dt><dd>Angular upgrade I contributed to</dd></div>
+        <div><dt>~80%</dt><dd>E2E test coverage authored</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container two-col">
+      <h2 class="section-title">About</h2>
+      <div class="prose">
+        <p>I work across the stack at DispatchTrack, a logistics SaaS company — <strong>Angular and TypeScript</strong> on the frontend, <strong>Ruby on Rails</strong> on the backend. Most of my time goes into dashboards that show delivery and dispatch data in real time, and the shared component library that keeps them consistent.</p>
+        <p>I care about interfaces staying fast as data grows: <strong>RxJS</strong> for clean data streams, <strong>NgRx</strong> for predictable state, and <strong>Playwright</strong> so regressions get caught before they ship. I also use Claude and Cursor AI day to day to move faster without dropping code quality.</p>
+
+        <div class="code-monitor" aria-hidden="true">
+          <svg class="monitor-frame" viewBox="0 0 900 430" fill="none">
+            <rect x="10" y="10" width="880" height="350" rx="14" stroke="var(--blue)" stroke-width="2"/>
+            <line x1="10" y1="46" x2="890" y2="46" stroke="var(--line)" stroke-width="2"/>
+            <circle cx="30" cy="28" r="4.5" fill="var(--pink)"/>
+            <circle cx="46" cy="28" r="4.5" fill="var(--blue)" opacity="0.7"/>
+            <circle cx="62" cy="28" r="4.5" fill="var(--line)"/>
+            <line x1="450" y1="360" x2="450" y2="392" stroke="var(--blue)" stroke-width="2"/>
+            <line x1="370" y1="410" x2="530" y2="410" stroke="var(--blue)" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <div class="code-screen">
+            <pre><code id="typing-code"></code><span class="type-cursor"></span></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="section">
+    <div class="container two-col">
+      <h2 class="section-title">Experience</h2>
+      <div class="stack">
+        <article class="card">
+          <header class="card-head">
+            <div>
+              <h3>Associate Software Engineer</h3>
+              <p class="sub">DispatchTrack · Hyderabad, India</p>
+            </div>
+            <span class="date">Jun 2024 — Present</span>
+          </header>
+          <ul class="bullets">
+            <li>Contributed to a major <strong>Angular upgrade from v13 to v22</strong> and the backend migration from <strong>Rails 2 to Rails 8</strong>, reducing technical debt and improving performance and security.</li>
+            <li>Built responsive, real-time <strong>delivery tracking dashboards</strong> used by thousands of daily active users.</li>
+            <li>Owned the internal <strong>shared component library</strong>, driving reuse and consistent UI across products.</li>
+            <li>Built dynamic filtering and data-table components, using <strong>trackBy</strong> and <strong>RxJS debounceTime</strong> to cut unnecessary DOM updates and API calls.</li>
+            <li>Integrated <strong>OAuth 2.0</strong> on the frontend alongside a Node.js service layer to strengthen API security.</li>
+            <li>Authored <strong>Playwright</strong> E2E suites reaching ~80% coverage, reducing manual regression effort.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <header class="card-head">
+            <div>
+              <h3>Software Development Intern</h3>
+              <p class="sub">Technacle · Bangalore, India (Remote)</p>
+            </div>
+            <span class="date">Aug 2023 — Mar 2024</span>
+          </header>
+          <ul class="bullets">
+            <li>Built responsive web pages with HTML, CSS, and JavaScript, and implemented CRUD operations with Python and MySQL.</li>
+            <li>Worked hands-on with full-stack workflows, REST principles, and database query optimization.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <div class="container two-col">
+      <h2 class="section-title">Skills</h2>
+      <dl class="skills">
+        <div class="skill-row">
+          <dt>Frontend</dt>
+          <dd><span>Angular</span><span>TypeScript</span><span>JavaScript</span><span>RxJS</span><span>NgRx</span><span>HTML &amp; CSS</span><span>Bootstrap</span></dd>
+        </div>
+        <div class="skill-row">
+          <dt>Backend</dt>
+          <dd><span>Ruby on Rails</span><span>Node.js</span><span>REST APIs</span><span>MySQL</span></dd>
+        </div>
+        <div class="skill-row">
+          <dt>Testing &amp; tools</dt>
+          <dd><span>Playwright</span><span>Git &amp; GitHub</span><span>Jira</span><span>Agile</span></dd>
+        </div>
+        <div class="skill-row">
+          <dt>AI-assisted dev</dt>
+          <dd><span>Claude</span><span>Cursor AI</span></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
     <div class="container">
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="dot"></span>Open to new opportunities</div>
-          <h1 class="hero-title">Mayuraj Ranawat</h1>
-          <div class="hero-role">Associate Software Engineer</div>
-          <p class="hero-desc">I build Angular applications that logistics teams rely on every day — real-time dispatch dashboards, shared component systems, and the Rails services behind them. 2.8+ years turning complex operational data into interfaces people can act on quickly.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">View my work
-              <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-            <a class="btn btn-ghost" href="#contact">Get in touch</a>
-          </div>
-          <a class="resume-link" href="assets/Mayuraj_Ranawat_Resume.pdf" download="Mayuraj_Ranawat_Resume.pdf">
-            <svg viewBox="0 0 16 16" fill="none"><path d="M8 2v8m0 0l-3-3m3 3l3-3M3 13h10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Download résumé (PDF)
-          </a>
-          <div class="hero-meta">
-            <div><strong>2.8+ yrs</strong>professional experience</div>
-            <div><strong>v13 → v22</strong>Angular upgrade led</div>
-            <div><strong>~80%</strong>E2E test coverage authored</div>
-          </div>
-        </div>
-
-        <div class="hero-visual">
-          <div class="terminal">
-            <div class="terminal-bar">
-              <span class="t-dot dot-pink"></span>
-              <span class="t-dot dot-blue"></span>
-              <span class="t-dot dot-line"></span>
-              <span class="terminal-title">mayuraj — git log</span>
-            </div>
-            <div class="terminal-body" id="git-log-body">
-              <div class="terminal-lines" id="git-log-lines"></div>
-            </div>
-          </div>
-        </div>
+      <div class="section-head">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">Things I've designed and built end to end, outside of work.</p>
       </div>
-    </div>
-  </section>
 
-  <section id="about">
-    <div class="container reveal">
-      <div class="section-label">About</div>
-      <h2 class="section-title">Angular is where I do my deepest work</h2>
-      <div class="about-grid">
-        <div class="about-copy">
-          <p>I'm an Associate Software Engineer at <strong>DispatchTrack</strong>, a logistics SaaS company, where I work across the stack — <strong>Angular and TypeScript</strong> on the frontend, <strong>Ruby on Rails</strong> on the backend. Most of my time goes into dashboards that show delivery and dispatch data in real time, and the shared component library that keeps them consistent.</p>
-          <p>I care about interfaces staying fast as data grows — <strong>RxJS</strong> for handling streams cleanly, <strong>NgRx</strong> for predictable state, and <strong>Playwright</strong> so regressions get caught before they ship. Lately that also means using <strong>Claude and Cursor AI</strong> deliberately in my day-to-day workflow, not as a shortcut but as a way to move faster without dropping code quality.</p>
-          <div class="stat-list">
-            <div class="stat"><b>Angular · TypeScript · RxJS · NgRx</b><span>Primary frontend stack</span></div>
-            <div class="stat"><b>Ruby on Rails · Node.js</b><span>Backend & service layer</span></div>
-            <div class="stat"><b>Playwright</b><span>End-to-end testing</span></div>
+      <article class="card featured">
+        <figure class="shot-frame" data-gallery>
+          <div class="shot-bar" aria-hidden="true">
+            <span class="t-dot dot-pink"></span>
+            <span class="t-dot dot-blue"></span>
+            <span class="t-dot dot-line"></span>
+            <span class="shot-url" data-shot-url>examorbit · candidate sign-in</span>
           </div>
-        </div>
-        <div class="about-visual">
-          <div class="code-monitor">
-            <svg class="monitor-frame" viewBox="0 0 900 430" fill="none" aria-hidden="true">
-              <rect x="10" y="10" width="880" height="350" rx="14" stroke="var(--blue)" stroke-width="2"/>
-              <line x1="10" y1="46" x2="890" y2="46" stroke="var(--line)" stroke-width="2"/>
-              <circle cx="30" cy="28" r="4.5" fill="var(--pink)"/>
-              <circle cx="46" cy="28" r="4.5" fill="var(--blue)" opacity="0.7"/>
-              <circle cx="62" cy="28" r="4.5" fill="var(--line)"/>
-              <line x1="450" y1="360" x2="450" y2="392" stroke="var(--blue)" stroke-width="2"/>
-              <line x1="370" y1="410" x2="530" y2="410" stroke="var(--blue)" stroke-width="2" stroke-linecap="round"/>
-            </svg>
-            <div class="code-screen">
-              <pre><code id="typing-code"></code><span class="type-cursor"></span></pre>
-            </div>
+          <div class="shot-view">
+            <img class="is-active" id="shot-candidate" src="assets/projects/examorbit-candidate.webp" width="1440" height="900" alt="ExamOrbit candidate sign-in page with the four exam steps: sign in, camera check, stay on the exam, submit" data-url="examorbit · candidate sign-in">
+            <img id="shot-admin" src="assets/projects/examorbit-admin-login.webp" width="1440" height="900" loading="lazy" alt="ExamOrbit admin console sign-in with the four admin steps: build exams, add candidates, watch results, review proctoring" data-url="examorbit · admin console">
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
+          <div class="shot-tabs" role="tablist" aria-label="ExamOrbit screenshots">
+            <button class="shot-tab" role="tab" aria-selected="true" aria-controls="shot-candidate">Candidate view</button>
+            <button class="shot-tab" role="tab" aria-selected="false" aria-controls="shot-admin" tabindex="-1">Admin console</button>
+          </div>
+        </figure>
 
-  <section id="experience">
-    <div class="container reveal">
-      <div class="section-label">Experience</div>
-      <h2 class="section-title">Where I've built this</h2>
-
-      <div class="timeline">
-        <div class="tl-item current reveal">
-          <div class="tl-dot"></div>
-          <div class="tl-head">
-            <div class="tl-role">Associate Software Engineer</div>
-            <div class="tl-date">Jun 2024 — Present</div>
-          </div>
-          <div class="tl-org">DispatchTrack <span>· Hyderabad, India</span></div>
-          <ul class="tl-list">
-            <li>Led a major <strong>Angular upgrade from v13 to v22</strong> and contributed to migrating the backend from <strong>Rails 2 to Rails 8</strong>, cutting technical debt while improving performance and security.</li>
-            <li>Built responsive, real-time <strong>logistics and delivery tracking dashboards</strong> used by thousands of daily active users.</li>
-            <li>Owned the internal <strong>shared component library</strong>, driving reusable component adoption and consistent UI/UX across products.</li>
-            <li>Designed dynamic filtering and data-table components; used <strong>trackBy</strong> and <strong>RxJS debounceTime</strong> to cut unnecessary DOM updates and API calls.</li>
-            <li>Integrated <strong>OAuth 2.0</strong> on the frontend and worked with a <strong>Node.js</strong> service layer to strengthen API security.</li>
-            <li>Authored <strong>Playwright</strong> E2E suites reaching ~80% coverage, reducing manual regression effort and increasing release confidence.</li>
-            <li>Used <strong>Claude and Cursor AI</strong> for code generation, refactoring, and debugging as part of daily development.</li>
-          </ul>
-        </div>
-
-        <div class="tl-item reveal" style="transition-delay:0.1s">
-          <div class="tl-dot"></div>
-          <div class="tl-head">
-            <div class="tl-role">Software Development Intern</div>
-            <div class="tl-date">Aug 2023 — Mar 2024</div>
-          </div>
-          <div class="tl-org">Technacle <span>· Bangalore, India (Remote)</span></div>
-          <ul class="tl-list">
-            <li>Built responsive web pages with <strong>HTML, CSS, and JavaScript</strong>, and implemented CRUD operations with <strong>Python and MySQL</strong>.</li>
-            <li>Got hands-on with full-stack workflows, REST principles, and database query optimization.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="skills">
-    <div class="container reveal">
-      <div class="section-label">Skills</div>
-      <h2 class="section-title">What I build with</h2>
-      <div class="skill-grid">
-        <div class="skill-group reveal">
-          <h3>Frontend</h3>
-          <div class="skill-tags">
-            <span>Angular</span><span>TypeScript</span><span>JavaScript (ES6+)</span><span>RxJS</span><span>NgRx</span><span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>Responsive Design</span>
-          </div>
-        </div>
-        <div class="skill-group reveal" style="transition-delay:0.08s">
-          <h3>Backend</h3>
-          <div class="skill-tags">
-            <span>Ruby on Rails</span><span>Node.js</span><span>REST API Design</span>
-          </div>
-        </div>
-        <div class="skill-group reveal" style="transition-delay:0.16s">
-          <h3>Testing &amp; Tools</h3>
-          <div class="skill-tags">
-            <span>Playwright</span><span>MySQL</span><span>Git &amp; GitHub</span><span>Jira</span><span>VS Code</span><span>Agile</span>
-          </div>
-        </div>
-        <div class="skill-group reveal" style="transition-delay:0.24s">
-          <h3>AI-Assisted Development</h3>
-          <div class="skill-tags">
-            <span>Claude</span><span>Cursor AI</span><span>AI Code Generation</span><span>AI-assisted Refactoring &amp; Debugging</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <div class="container reveal">
-      <div class="section-label">Projects</div>
-      <h2 class="section-title">What I've built on my own</h2>
-
-      <div class="project reveal">
-        <div class="project-top">
+        <div class="featured-body">
+          <span class="eyebrow-tag">Featured project</span>
           <h3>ExamOrbit</h3>
-        </div>
-        <p class="project-desc">An online examination platform with separate admin and student workflows — question management, authentication, exam attempts, and response submission, backed by structured state management for the exam flow.</p>
-        <div class="project-stack"><span>Angular</span><span>NgRx</span><span>Supabase</span></div>
-      </div>
+          <p class="pitch">An online exam platform with AI webcam proctoring. Admins build exams, invite candidates and grade results; candidates are monitored right in the browser.</p>
 
-      <div class="project reveal" style="transition-delay:0.1s">
-        <div class="project-top">
-          <h3>Portfolio Website</h3>
+          <ul class="feature-list">
+            <li>
+              <span class="f-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6a2 2 0 0 1 2 2H7a2 2 0 0 1 2-2zM7 6H5v15h14V6h-2"/><path d="M9 12h6M9 16h4"/></svg></span>
+              <span><b>Exam builder</b> MCQ &amp; typed questions, drag-and-drop order</span>
+            </li>
+            <li>
+              <span class="f-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M3 12s3.5-7 9-7 9 7 9 7-3.5 7-9 7-9-7-9-7z"/></svg></span>
+              <span><b>AI proctoring</b> MediaPipe face detection, tab-switch &amp; copy/paste flags</span>
+            </li>
+            <li>
+              <span class="f-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20c-.5-2.4-1.8-4-3.5-4.8"/></svg></span>
+              <span><b>Candidates</b> Generated logins, CSV import &amp; export</span>
+            </li>
+            <li>
+              <span class="f-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+              <span><b>Grading</b> Auto-marked MCQs, reviewed typed answers, score summaries</span>
+            </li>
+          </ul>
+
+          <div class="tags tags-sm"><span>Angular 21</span><span>NgRx</span><span>Material 3</span><span>SSR</span><span>Supabase</span><span>MediaPipe</span><span>Vitest</span></div>
+
+          <div class="project-actions">
+            <a class="btn btn-primary" href="https://github.com/Mayuraj22/exam-orbit" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 4L2 8l4 4M10 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              View source
+            </a>
+          </div>
         </div>
-        <p class="project-desc">A responsive personal site to showcase projects, technical skills, and professional experience — the one you're looking at now.</p>
-        <div class="project-stack"><span>Angular</span><span>Responsive Web Design</span></div>
+      </article>
+
+      <div class="project-row">
+        <article class="card mini-project">
+          <div class="mini-top">
+            <span class="f-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+            <a class="text-link" href="https://github.com/Mayuraj22/Mayuraj-Porfolio" target="_blank" rel="noopener">View code <span aria-hidden="true">↗</span></a>
+          </div>
+          <h3>Portfolio Website</h3>
+          <p>This site, hand-built without a framework. Responsive, accessible and fast, with no build step.</p>
+          <div class="tags tags-sm"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+
+        <a class="card mini-project more-card" href="https://github.com/Mayuraj22" target="_blank" rel="noopener">
+          <div class="mini-top">
+            <span class="f-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span>
+            <span class="text-link" aria-hidden="true">↗</span>
+          </div>
+          <h3>More on GitHub</h3>
+          <p>Smaller experiments and practice projects, including an inventory system and web page clones.</p>
+          <span class="more-handle">github.com/Mayuraj22</span>
+        </a>
       </div>
     </div>
   </section>
 
-  <section id="education">
-    <div class="container reveal">
-      <div class="section-label">Education &amp; Certifications</div>
-      <h2 class="section-title">Background</h2>
-      <div class="edu-grid">
-        <div class="edu-block reveal">
-          <h3>Education</h3>
-          <div class="edu-entry">
-            <b>B.Tech, Computer Science and Engineering</b>
-            <span>2019 — 2023 · CGPA 9.02 / 10</span>
+  <!-- Education -->
+  <section id="education" class="section">
+    <div class="container two-col">
+      <h2 class="section-title">Education</h2>
+      <ul class="plain-list">
+        <li>
+          <div><b>B.Tech, Computer Science and Engineering</b><span>CGPA 9.02 / 10</span></div>
+          <span class="date">2019 — 2023</span>
+        </li>
+        <li>
+          <div><b>Claude 101</b><span>Anthropic Skilljar</span></div>
+          <span class="date">Certification</span>
+        </li>
+        <li>
+          <div><b>The Complete Web Developer Course 2.0</b><span>Udemy</span></div>
+          <span class="date">Certification</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container two-col">
+      <h2 class="section-title">Contact</h2>
+      <div>
+        <p class="contact-lead">I'm open to Frontend and Full Stack roles. Reach out directly or drop a message — I usually reply within a day.</p>
+
+        <div class="contact-grid">
+          <div class="contact-panel">
+            <h3 class="panel-title">Reach me directly</h3>
+            <ul class="contact-list">
+              <li>
+                <a href="mailto:mayuranawat@gmail.com">
+                  <span class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+                  <span class="c-text"><span class="c-label">Email</span><span class="c-value">mayuranawat@gmail.com</span></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://linkedin.com/in/mayuraj-kunwar-ranawat" target="_blank" rel="noopener">
+                  <span class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-3.5c0-1 .8-1.5 1.6-1.5.9 0 1.4.6 1.4 1.6V16"/></svg></span>
+                  <span class="c-text"><span class="c-label">LinkedIn</span><span class="c-value">mayuraj-kunwar-ranawat</span></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/Mayuraj22" target="_blank" rel="noopener">
+                  <span class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span>
+                  <span class="c-text"><span class="c-label">GitHub</span><span class="c-value">Mayuraj22</span></span>
+                </a>
+              </li>
+              <li>
+                <div class="contact-static">
+                  <span class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+                  <span class="c-text"><span class="c-label">Phone</span><span class="c-value">+91 ••••• •••36 <small>Shared on request</small></span></span>
+                </div>
+              </li>
+            </ul>
           </div>
-        </div>
-        <div class="edu-block reveal" style="transition-delay:0.1s">
-          <h3>Certifications</h3>
-          <div class="edu-entry">
-            <b>The Complete Web Developer Course 2.0</b>
-            <span>Udemy</span>
+
+          <div class="contact-panel">
+            <h3 class="panel-title">Send a message</h3>
+        <form class="card form" id="contact-form" action="https://formspree.io/f/mnpqkjlv" method="POST">
+          <div class="form-row">
+            <div class="field">
+              <label for="cf-name">Name</label>
+              <input type="text" id="cf-name" name="name" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="cf-email">Email</label>
+              <input type="email" id="cf-email" name="email" autocomplete="email" required>
+            </div>
           </div>
-          <div class="edu-entry">
-            <b>Claude 101</b>
-            <span>Anthropic Skilljar</span>
+          <div class="field">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="4" required></textarea>
+          </div>
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+          <button type="submit" class="btn btn-primary" id="cf-submit">Send message</button>
+          <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>
+        </form>
           </div>
         </div>
       </div>
@@ -232,109 +342,12 @@
 
 </main>
 
-<button class="back-to-top" id="back-to-top" aria-label="Back to top">
-  <svg viewBox="0 0 16 16" fill="none"><path d="M8 13V3M3 7l5-5 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-</button>
-
-<footer id="contact">
-  <div class="container reveal">
-    <div class="section-label">Contact</div>
-    <h2 class="contact-title">Let's talk about your next Angular hire</h2>
-    <p class="contact-desc">I'm currently open to Frontend and Full Stack roles. Reach me directly below, or leave a message and I'll get back to you within a day.</p>
-
-    <div class="contact-grid">
-      <div class="contact-col">
-        <h3 class="contact-col-heading">Reach me directly</h3>
-        <div class="contact-links">
-          <a class="flip-card" href="mailto:mayuranawat@gmail.com">
-            <div class="flip-inner">
-              <div class="flip-face flip-front">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg>
-                <span class="flip-label">Email</span>
-              </div>
-              <div class="flip-face flip-back">
-                <span class="flip-value">mayuranawat@gmail.com</span>
-                <span class="arrow">↗</span>
-              </div>
-            </div>
-          </a>
-          <a class="flip-card" href="tel:+917597060636">
-            <div class="flip-inner">
-              <div class="flip-face flip-front">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2c1 3 3 5 6 6l2-2 5 2v2c0 1-1 2-2 2C10 20 4 14 4 5z"/></svg>
-                <span class="flip-label">Phone</span>
-              </div>
-              <div class="flip-face flip-back">
-                <span class="flip-value">+91 7597060636</span>
-                <span class="arrow">↗</span>
-              </div>
-            </div>
-          </a>
-          <a class="flip-card" href="https://linkedin.com/in/mayuraj-kunwar-ranawat" target="_blank" rel="noopener">
-            <div class="flip-inner">
-              <div class="flip-face flip-front">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-3.5c0-1 .8-1.5 1.6-1.5.9 0 1.4.6 1.4 1.6V16"/></svg>
-                <span class="flip-label">LinkedIn</span>
-              </div>
-              <div class="flip-face flip-back">
-                <span class="flip-value">mayuraj-kunwar-ranawat</span>
-                <span class="arrow">↗</span>
-              </div>
-            </div>
-          </a>
-          <a class="flip-card" href="https://github.com/Mayuraj22" target="_blank" rel="noopener">
-            <div class="flip-inner">
-              <div class="flip-face flip-front">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3a9 9 0 0 0-2.8 17.5c.4.1.6-.2.6-.4v-1.6c-2.5.5-3-1.1-3-1.1-.4-1-1-1.3-1-1.3-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1 2.9.8.1-.7.4-1.1.6-1.3-2-.2-4.1-1-4.1-4.4 0-1 .3-1.7.9-2.4-.1-.2-.4-1.1.1-2.3 0 0 .8-.2 2.5 1a8.6 8.6 0 0 1 4.6 0c1.7-1.2 2.5-1 2.5-1 .5 1.2.2 2.1.1 2.3.6.7.9 1.4.9 2.4 0 3.4-2.1 4.2-4.1 4.4.3.3.6.9.6 1.8v2.6c0 .2.2.5.6.4A9 9 0 0 0 12 3z"/></svg>
-                <span class="flip-label">GitHub</span>
-              </div>
-              <div class="flip-face flip-back">
-                <span class="flip-value">Mayuraj22</span>
-                <span class="arrow">↗</span>
-              </div>
-            </div>
-          </a>
-        </div>
-      </div>
-
-      <div class="contact-col">
-        <h3 class="contact-col-heading">Or send a message</h3>
-        <!--
-          Contact form — powered by Formspree (https://formspree.io).
-          1. Create a free account at formspree.io and add a new form.
-          2. Copy the form ID it gives you (looks like "mzzvqjkd").
-          3. Replace YOUR_FORM_ID below with that ID.
-          Until you do that, submissions will fail with a 404 from Formspree.
-        -->
-        <form class="contact-form" id="contact-form" action="https://formspree.io/f/mnpqkjlv" method="POST">
-          <div class="form-field">
-            <label for="cf-name">Name</label>
-            <input type="text" id="cf-name" name="name" autocomplete="name" required>
-          </div>
-          <div class="form-field">
-            <label for="cf-email">Email</label>
-            <input type="email" id="cf-email" name="email" autocomplete="email" required>
-          </div>
-          <div class="form-field">
-            <label for="cf-message">Message</label>
-            <textarea id="cf-message" name="message" rows="4" required></textarea>
-          </div>
-          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-          <button type="submit" class="btn btn-primary" id="cf-submit">Send message
-            <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </div>
-
-    <div class="foot-note">
-      <span>Mayuraj Ranawat — Hyderabad, India</span>
-      <span>© 2026 Mayuraj Ranawat</span>
-    </div>
+<footer class="footer">
+  <div class="container">
+    <span>© 2026 Mayuraj Ranawat</span>
+    <span>Hyderabad, India</span>
   </div>
 </footer>
-
 
 <script src="script.js" defer></script>
 </body>
