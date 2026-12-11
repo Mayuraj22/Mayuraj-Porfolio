@@ -1,50 +1,32 @@
 # Mayuraj Ranawat — Portfolio
 
-A personal portfolio site — Angular/TypeScript-focused Associate Software Engineer,
-built with plain HTML, CSS, and JavaScript (no framework, no build step).
+Personal portfolio of a full stack engineer (Angular & Ruby on Rails), frontend at heart.
+Plain HTML, CSS and JavaScript: no framework, no build step. Deployed on Vercel.
 
 ## Structure
 
 ```
 .
-├── index.html          # Page structure and content
-├── style.css           # All styling (dark theme, animations, responsive layout)
-├── script.js           # Scroll reveal, typing effects, contact form, back-to-top, etc.
-├── assets/
-│   └── Mayuraj_Ranawat_Resume.pdf
-└── README.md
+├── index.html        # Main page: hero, journey, work, lessons, toolbox, contact (CSS + JS inline)
+├── interests.html    # Interests page, linked from the menu
+├── 404.html          # Not-found page (served automatically by Vercel)
+└── assets/
+    ├── photos/       # Portraits and desk photo (WebP)
+    ├── projects/     # Project screenshots (WebP)
+    ├── og-card.jpg   # 1200x630 link preview image
+    └── Mayuraj_Ranawat_Resume.pdf
 ```
 
 ## Running locally
 
-No build tools needed — it's static HTML/CSS/JS. Either:
+```
+python -m http.server 5173
+```
 
-- Open `index.html` directly in a browser, or
-- Serve it locally so relative paths behave exactly like production:
-  ```
-  npx serve .
-  ```
+Then open http://localhost:5173.
 
-## Before deploying
+## Notes
 
-The contact form (in the "Contact" section) is wired to **Formspree**. Open
-`index.html`, search for `YOUR_FORM_ID`, and replace it with your real
-Formspree form ID (sign up free at [formspree.io](https://formspree.io)).
-Until that's done, the form will show a friendly "not connected yet" message
-instead of failing silently.
-
-## Deploying
-
-**Vercel**
-1. Push this folder to a GitHub repo.
-2. Go to [vercel.com/new](https://vercel.com/new), import the repo.
-3. Framework preset: "Other" (it's static — no build command needed).
-4. Deploy. Vercel will serve `index.html` at the root automatically.
-
-**GitHub Pages**
-1. Push this folder to a GitHub repo.
-2. Repo Settings → Pages → Deploy from branch → pick `main` and `/ (root)`.
-3. Your site will be live at `https://<username>.github.io/<repo-name>/`.
-
-Either way, no environment variables or build steps are required — it's
-plain static files.
+- Light and dark themes; pull the bulb in the header to switch (choice saved in localStorage).
+- Contact form posts to Formspree.
+- Live demo buttons are disabled until the demo links are ready.
