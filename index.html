@@ -553,7 +553,7 @@ header .wrap{position:relative}
 <footer><div class="wrap"><span>© 2026 Mayuraj Ranawat</span><span>Built with care, and tested.</span></div></footer>
 
 <script>
-const T=['Angular','TypeScript','RxJS','NgRx','Rails','Node.js','MySQL','Playwright'],T2=['DispatchTrack','Technacle','ExamOrbit','B.Tech CSE','Reactive Forms','Supabase','Material 3','Rails 2 → 8'];
+const T=['Angular','TypeScript','RxJS','NgRx','Rails','Node.js','MySQL','Playwright'],T2=['DispatchTrack','Technacle','ExamOrbit','B.Tech CSE','Reactive Forms','OAuth 2.0','Supabase','Material 3','Rails 2 → 8'];
 const fill=(id,a)=>document.getElementById(id).innerHTML=[...a,...a].map(t=>`<span>${t}</span>`).join('');fill('m1',T);fill('m2',T2);
 /* reveal + counters */
 const cnt=el=>{const n=+el.dataset.n,p=el.dataset.p||'',s=el.dataset.s||'',t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1300);el.textContent=p+Math.round(n*(1-Math.pow(1-k,3)))+s;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
