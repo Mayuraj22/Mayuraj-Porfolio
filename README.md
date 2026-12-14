@@ -14,7 +14,7 @@ Plain HTML, CSS and JavaScript: no framework, no build step. Deployed on Vercel.
     ├── photos/       # Portraits and desk photo (WebP)
     ├── projects/     # Project screenshots (WebP)
     ├── og-card.jpg   # 1200x630 link preview image
-    └── Mayuraj_Ranawat_Resume.pdf
+    └── Mayuraj_Ranawat_Resume2k27.pdf
 ```
 
 ## Running locally
